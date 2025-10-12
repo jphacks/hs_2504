@@ -2,6 +2,9 @@
 venv/
 .venv/
 
+# データ保管フォルダ
+data/
+
 # Python キャッシュ
 __pycache__/
 *.py[cod]
